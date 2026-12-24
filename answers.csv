@@ -1,0 +1,13 @@
+Q,Question,Answer
+Q1,Delivered orders after cleaning,316981
+Q2,Net GMV by city,Mumbai > Bengaluru > Gurugram > Hyderabad
+Q3,Night share %,16.89
+Q4,AOV night / day,475.08 / 575.30
+Q5,On-time % night / day,80.31 / 66.58
+Q6,CM/order night / day,-21.52 / 97.17
+Q7,Worst night city CM,Hyderabad -51.84
+Q8,Night repeat rate %,85.72
+Q9,Refund rate night / day %,3.71 / 1.66
+Q10,Duplicate rows removed,1133
+Q11,Raw UTC rows,102224
+Q12,Experiment lift %,14.85
